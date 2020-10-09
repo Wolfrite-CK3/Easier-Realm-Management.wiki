@@ -1,3 +1,4 @@
 - [Home](https://github.com/WolfDKs-CK3-Modding/Easier-Realm-Management/wiki)
 - Mod Description
+   - [Features](https://github.com/WolfDKs-CK3-Modding/Easier-Realm-Management/wiki/Features)
 - Behind The Scenes 
