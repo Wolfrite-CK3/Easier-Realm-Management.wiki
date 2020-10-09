@@ -10,6 +10,7 @@ The name of the flags, should 9/10 times indicate what exactly they effect.
 - erm_mute_task_conversion
 - erm_mute_task_promote_culture
 - erm_mute_task_increase_control
+- erm_mute_task_develop_county
 
 # Councilor Flags
 - erm_stop_multiple_letters
