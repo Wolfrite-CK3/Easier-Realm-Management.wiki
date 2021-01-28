@@ -1,5 +1,12 @@
 # Versions
 
+## [b] V1.0.4 [/b]
+
+- Added Russian Translation
+- Included Changes from version 1.2 of game
+- Added New Option to ignore Soft Cap of Develop County
+  - Soft Cap is not ingored when locating valid counties for automatic assignment!
+
 ## [b] V1.0.3 [/b]
 
 - Added French Translation.
