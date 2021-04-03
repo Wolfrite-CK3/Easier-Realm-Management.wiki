@@ -1,11 +1,19 @@
 # Versions
 
+## [b] V1.0.5 [/b]
+
+- Actually included the changes from last version. Woops :)
+- Fixed a few broken Localization, due to Paradox removing them in favor of others.
+- Compressed most of the decisions into one.
+- Added missing description part to Develop County
+- Added missing Focused Development with Uncapped case (I think)
+
 ## [b] V1.0.4 [/b]
 
 - Added Russian Translation.
 - Included Changes from version 1.2 of game.
 - Added New Option to ignore Soft Cap of Develop County.
-  - Soft Cap is not ingored when locating valid counties for automatic assignment!
+  - Soft Cap is not ignored when locating valid counties for automatic assignment!
 
 ## [b] V1.0.3 [/b]
 
