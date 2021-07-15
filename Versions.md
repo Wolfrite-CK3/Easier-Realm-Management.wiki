@@ -1,5 +1,11 @@
 # Versions
 
+## [b] V1.0.6 [/b]
+
+- Added German Translation.
+- Added Chinese translation.
+- Updated Supported game version to 1.3.*
+
 ## [b] V1.0.5 [/b]
 
 - Actually included the changes from last version. Woops :)
